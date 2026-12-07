@@ -1,21 +1,25 @@
-<h1 align="center">Hi 👋, I'm Sarvesh Patil</h1>
-<h3 align="center">Master's Student from India</h3>
+# Hi 👋, I'm Sarvesh Patil
 
-- 🔭 I’m Currently Pursuing **MCA**
+### Management Trainee @ Deloitte | Mumbai, India
 
-- 🌱 I’m currently learning **programming in C and Java, focusing on Data Structures and Algorithms (DSA) and Design and Analysis of Algorithms (DAA).**
+## About Me
 
-- 💬 Ask me about **Programming in C and Java Data Structures and Algorithms (DSA) Design and Analysis of Algorithms (DAA) , Relational DataBase Management (RDBMS)**
+- 🔭 I'm currently working as a **Management Trainee at Deloitte**
+- 🎓 I studied **Master of Computer Applications (MCA)** at Manipal University Jaipur
+- 🌱 I'm interested in **Data Analytics, Business Intelligence and AI**
+- 💬 Ask me about **Business Analysis, SQL, Python, Excel, C, Java, DSA, DAA and RDBMS**
+- ⚡ Fun fact: **Elk Cloner, one of the first personal computer viruses to spread in the wild, was written in 1982**
 
-- 📫 How to reach me **Sarrveshpatil@gmail.com**
+## Languages and Tools
 
-- ⚡ Fun fact **The first computer virus was created in 1983 and was called "Elk Cloner."**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/sarrvesh-patil-" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/sarrvesh-patil-" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/sarrveshpatil" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="sarrveshpatil" height="30" width="40" /></a>
-</p>
+## Connect with Me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> </p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sarrvesh-patil-)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://www.leetcode.com/sarrveshpatil)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarrveshpatil@gmail.com)
