@@ -22,7 +22,6 @@
 
 | Project | About |
 |---|---|
-| [Black-Scholes Option Pricer](https://github.com/SarrveshP/black-scholes-option-pricer) | Prices European options, with interactive charts and sensitivity analysis (Python, NumPy, SciPy, Streamlit) |
 | [Zomato BI Dashboard](https://github.com/SarrveshP/Zomato_BI_Dashboard) | Business intelligence dashboard on Zomato data |
 | [Uber Analysis](https://github.com/SarrveshP/Uber-Analysis) | Data analysis of Uber data in Jupyter Notebook |
 | [Twitter Sentiment Analysis](https://github.com/SarrveshP/Twitter_Sentiment_Analysis) | Sentiment analysis of Twitter data in Jupyter Notebook |
