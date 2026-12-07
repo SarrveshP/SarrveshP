@@ -18,6 +18,16 @@
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
+## Featured Projects
+
+| Project | About |
+|---|---|
+| [Black-Scholes Option Pricer](https://github.com/SarrveshP/black-scholes-option-pricer) | Prices European options, with interactive charts and sensitivity analysis (Python, NumPy, SciPy, Streamlit) |
+| [Zomato BI Dashboard](https://github.com/SarrveshP/Zomato_BI_Dashboard) | Business intelligence dashboard on Zomato data |
+| [Uber Analysis](https://github.com/SarrveshP/Uber-Analysis) | Data analysis of Uber data in Jupyter Notebook |
+| [Twitter Sentiment Analysis](https://github.com/SarrveshP/Twitter_Sentiment_Analysis) | Sentiment analysis of Twitter data in Jupyter Notebook |
+| [Personal Finance Tracker](https://github.com/SarrveshP/Personal-Finance-Tracker) | A project for tracking personal finances |
+
 ## Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sarrvesh-patil-)
